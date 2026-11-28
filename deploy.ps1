@@ -4,7 +4,7 @@
 # Usage: powershell -ep bypass -c "iex(irm 'https://raw.githubusercontent.com/USER/REPO/main/deploy.ps1')"
 
 param(
-    [string]$RepoRaw  = "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main",
+    [string]$RepoRaw  = "https://raw.githubusercontent.com/nexsteam009-cmd/TiQyMapperV2/main",
     [string]$WorkDir  = "$env:TEMP\tq_$(Get-Random -Maximum 9999)",
     [switch]$NoClean  = $false
 )
@@ -35,9 +35,9 @@ Log "[+] Work dir: $WorkDir"
 try {
     # --- Download files ---
     $files = @(
-        @{ url = "$RepoRaw/bin/DriverTiQy.sys";     dst = "$WorkDir\DriverTiQy.sys" },
-        @{ url = "$RepoRaw/bin/tiqy_mapper2.exe";   dst = "$WorkDir\tiqy_mapper2.exe" },
-        @{ url = "$RepoRaw/bin/tiqy_test.exe";      dst = "$WorkDir\tiqy_test.exe" }
+        @{ url = "$RepoRaw/DriverTiQy.sys";     dst = "$WorkDir\DriverTiQy.sys" },
+        @{ url = "$RepoRaw/tiqy_mapper2.exe";   dst = "$WorkDir\tiqy_mapper2.exe" },
+        @{ url = "$RepoRaw/tiqy_test.exe";      dst = "$WorkDir\tiqy_test.exe" }
     )
 
     $wc = New-Object System.Net.WebClient
