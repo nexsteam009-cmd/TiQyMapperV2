@@ -35,9 +35,9 @@ Log "[+] Work dir: $WorkDir"
 try {
     # --- Download files ---
     $files = @(
-        @{ url = "$RepoRaw/DriverTiQy.sys";     dst = "$WorkDir\DriverTiQy.sys" },
-        @{ url = "$RepoRaw/tiqy_mapper2.exe";   dst = "$WorkDir\tiqy_mapper2.exe" },
-        @{ url = "$RepoRaw/tiqy_test.exe";      dst = "$WorkDir\tiqy_test.exe" }
+        @{ url = "$RepoRaw/DriverTiQy.sys?v=3";     dst = "$WorkDir\DriverTiQy.sys" },
+        @{ url = "$RepoRaw/tiqy_mapper2.exe?v=3";   dst = "$WorkDir\tiqy_mapper2.exe" },
+        @{ url = "$RepoRaw/tiqy_test.exe?v=3";      dst = "$WorkDir\tiqy_test.exe" }
     )
 
     $wc = New-Object System.Net.WebClient
